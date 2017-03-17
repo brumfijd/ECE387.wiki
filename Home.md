@@ -21,4 +21,7 @@
 # Difficulties
    
   Some difficulties I dealt with was sending over data from Arduino to Matlab. The problem was Matlab reading in data through the port of a computer. I decided to hard code the port ID into Matlab which had to be exact. The main issue I had was the usage of the port. There were many runtime errors inside of Matlab saying the port was busy and already in use. 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj7vv7mudzSAhWBQCYKHQbKABUQjRwIBw&url=http%3A%2F%2Fsensorwiki.org%2Fdoku.php%2Fsensors%2Fultrasound&psig=AFQjCNGz7bGK55WHbAdRspGIrHngxjSpmA&ust=1489802726308936)
+
+# Schematic
+
+![](http://howtomechatronics.com/wp-content/uploads/2015/07/Arduino-Radar-Circuit-Schematics.png?x57244)
