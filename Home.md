@@ -1,4 +1,4 @@
-# ECE 387 Midterm Project
+![](https://electrosome.com/wp-content/uploads/2014/08/HC-SR04-Ultrasonic-Sensor.jpg)# ECE 387 Midterm Project
 
 # Jake Brumfield's Radar Scanner
 
