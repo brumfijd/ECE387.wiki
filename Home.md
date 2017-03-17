@@ -25,3 +25,7 @@
 # Schematic
 
 ![](http://howtomechatronics.com/wp-content/uploads/2015/07/Arduino-Radar-Circuit-Schematics.png?x57244)
+
+# Final Output
+
+![](https://1.bp.blogspot.com/-53LtW58k51M/VszdLHM3YiI/AAAAAAAAACU/q3mSrqVPkHs/s1600/radar.png)
